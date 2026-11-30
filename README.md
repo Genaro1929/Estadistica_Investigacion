@@ -20,4 +20,11 @@ Curso_de_Doctorado_Semestre_Agosto2026
 ---
 ## Contenido del curso
 ---
++ El curso se desarrollo en 8 semanas en donde se abordaron las siguientes actividades:
 
++ 1. Introducción de la plataforma Github y a el programa Rstudio 
++ 2. Elaboración de script RStudio, importando base de datos desde excel
++ 3. Se realiza prueba de shapiro Rstudio
++ 4. Elaboración de histogramas, calculando: media, desviación estandar, varianza 
++ 5. Se desarrollaron pruebas de correlación no paramétrica de Pearson 
++ 6. Análisis de Varianza y pruebas Tuckey
