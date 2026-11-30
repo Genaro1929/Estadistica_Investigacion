@@ -1,7 +1,7 @@
 ##Examen
 ##Genaro_López_Grimaldo
 
-datos <- data_frame(
+datos <-data.frame(
   Parcela =sprintf("P%02d", 1:30),
   Tratamiento = factor(
     rep(c("Testigo", "Ligero", "Moderado"), each = 10),
@@ -81,7 +81,7 @@ stripchart(
 modelo_reg <- lm(Incremento ~ Area_basal_inicial, data = Testigo)
 
 plot(
-  testigo$Area_basal_inicial, testigo$Incremento,
+  Testigo$Area_basal_inicial, Testigo$Incremento,
   pch = 16, col = "green",
   xlab = "Área basal inicial (m² ha⁻¹)",
   ylab = "Incremento de área basal (m² ha⁻¹ año⁻¹)"
@@ -140,6 +140,7 @@ par(mfrow = c(1, 2))
 plot(modelo_anova, which = 1)
 plot(modelo_anova, which = 2)
 par(mfrow = c(1, 1))
+
 
 
 
